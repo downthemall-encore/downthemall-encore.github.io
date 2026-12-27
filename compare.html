@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DownThemAll! 3.x, 4.x and Encore compared</title>
+<meta name="description" content="What the original DownThemAll! 3, the official DownThemAll! 4 and the unofficial Encore build each do: connections per file, checksums, mirrors, video streams, lists and looks.">
+<meta property="og:title" content="DownThemAll! 3.x, 4.x and Encore compared">
+<meta property="og:description" content="What the original DownThemAll! 3, the official DownThemAll! 4 and the unofficial Encore build each do: connections per file, checksums, mirrors, video streams, lists and looks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://downthemall-encore.github.io/compare.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-from="all">
+<div class="mica" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="top">
+	<div class="wrap top-in">
+		<a class="brand" href="index.html"><span class="glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><span class="brand-long">DownThemAll! </span>Encore</span></a>
+		<nav class="nav" aria-label="Pages"><a href="index.html">Home</a><a href="compare.html" aria-current="page">Compare</a><a href="changes.html">Under the hood</a></nav>
+	</div>
+	<div class="read" aria-hidden="true"></div>
+</header>
+<main>
+<section class="page-head wrap">
+	<h1>3.x, 4.x and Encore, side by side.</h1>
+	<p class="lede">What each version does, in plain words. What is said about 4.x comes from its published source, version 4.16.1, and its page on addons.mozilla.org. What is said about 3.x comes from running the original 3.1.2.146.</p>
+	<div class="from from-3">
+		<h2>If you use 3.x</h2>
+		<p>You already know how it works: the same windows, the same masks and filters. What is new is that it runs on a current Firefox again, that 93 things which were broken are repaired, and that it looks like it belongs on Windows 11. To use a build like this you move to Firefox Developer Edition or Nightly.</p>
+	</div>
+	<div class="from from-4">
+		<h2>If you use 4.x</h2>
+		<p>4 is the official add-on, it is signed, and it runs in every Firefox, which Encore does not. In exchange 4 leaves the transfer to Firefox's own downloader. Encore does the transfer itself, the way a separate download program would, and that is where the differences below come from. Four things 4 has were left out of Encore on purpose: the Manager in a tab or popup, a manual light or dark choice, downloads shown in Firefox's own list, and other languages.</p>
+	</div>
+	<div class="from from-all">
+		<h2>Three versions of one idea</h2>
+		<p>3.x is the original, which no longer runs on a current Firefox. 4.x is its official successor, rewritten to the rules for modern extensions. Encore is the original, repaired and rebuilt, for Firefox Developer Edition and Nightly on Windows.</p>
+	</div>
+	<div class="cmp-tools">
+		<div class="pick" role="group" aria-label="Which version do you use?"><button data-pick="3">I use 3.x</button><button data-pick="4">I use 4.x</button><button data-pick="all">Show all three</button></div>
+		<label><input type="checkbox" id="diff"> Only what differs from Encore</label>
+	</div>
+	<table class="cmp">
+		<thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col" class="c3">DownThemAll! 3.x<small>The original, 3.1.2.146</small></th><th scope="col" class="me">Encore<small>This build</small></th><th scope="col" class="c4">DownThemAll! 4.x<small>The official add-on, 4.16.1</small></th></tr></thead>
+		<tbody>
+<tr class="grp"><th colspan="4" scope="colgroup">Where it runs</th></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Current Firefox</th><td class="c3"><span class="v v-n">No.</span> It stops working after Firefox 147.</td><td class="me"><span class="v v-p">Partly.</span> Developer Edition and Nightly, 149 or later.</td><td class="c4"><span class="v v-y">Yes.</span> Every edition, the ordinary release included.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Ready to install</th><td class="c3"><span class="v v-n">No.</span> Not for a current Firefox.</td><td class="me"><span class="v v-n">No.</span> A showcase. Unsigned, and not distributed.</td><td class="c4"><span class="v v-y">Yes.</span> From addons.mozilla.org.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Works on</th><td class="c3">Windows, Mac and Linux.</td><td class="me">Windows only.</td><td class="c4">Windows, Mac and Linux.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Languages</th><td class="c3">21.</td><td class="me">English only.</td><td class="c4">Many.</td></tr>
+<tr class="grp"><th colspan="4" scope="colgroup">Getting the file</th></tr>
+<tr data-s3="1" data-s4="0"><th scope="row">Several connections for one file</th><td class="c3"><span class="v v-y">Yes.</span> Up to 10.</td><td class="me"><span class="v v-y">Yes.</span> Up to 10.</td><td class="c4"><span class="v v-n">No.</span> One. Firefox&#x27;s own downloader does the transfer.</td></tr>
+<tr data-s3="1" data-s4="0"><th scope="row">Carries on after a dropped connection</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-p">Partly.</span> As far as Firefox&#x27;s downloader can.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Retries by itself</th><td class="c3"><span class="v v-p">Partly.</span> A “too many requests” answer failed the download outright.</td><td class="me"><span class="v v-y">Yes.</span> Also after “too many requests”.</td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Checks the file against a checksum</th><td class="c3"><span class="v v-p">Partly.</span> One you typed in or got from a Metalink. One sent by the server was never used.</td><td class="me"><span class="v v-y">Yes.</span> Typed in, from a Metalink, or sent by the server.</td><td class="c4"><span class="v v-n">No</span> </td></tr>
+<tr data-s3="1" data-s4="0"><th scope="row">Several addresses for one file (mirrors)</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-n">No</span> </td></tr>
+<tr data-s3="1" data-s4="0"><th scope="row">Metalink files</th><td class="c3"><span class="v v-y">Yes.</span> With mirrors and checksums.</td><td class="me"><span class="v v-y">Yes.</span> With mirrors and checksums.</td><td class="c4"><span class="v v-p">Partly.</span> Takes one address per file and nothing else.</td></tr>
+<tr data-s3="1" data-s4="0"><th scope="row">Speed limit</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-n">No</span> </td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Schedule</th><td class="c3"><span class="v v-p">Partly.</span> The Manager never opened by itself at the start time.</td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-n">No</span> </td></tr>
+<tr data-s3="1" data-s4="1"><th scope="row">Limit of connections per site</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Compressed downloads</th><td class="c3"><span class="v v-n">No.</span> They failed at the very end.</td><td class="me"><span class="v v-y">Yes.</span> gzip, deflate, Brotli and Zstandard.</td><td class="c4"><span class="v v-y">Yes.</span> Firefox handles them.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Sites behind Cloudflare</th><td class="c3"><span class="v v-n">No.</span> Refused, because one cookie was left out.</td><td class="me"><span class="v v-y">Yes.</span> Sent with every cookie Firefox would send.</td><td class="c4">Not compared.</td></tr>
+<tr class="grp"><th colspan="4" scope="colgroup">Finding files on a page</th></tr>
+<tr data-s3="1" data-s4="1"><th scope="row">Every link, picture and video in one window, with filters</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
+<tr data-s3="0" data-s4="1"><th scope="row">Pictures that load as you scroll</th><td class="c3"><span class="v v-n">No.</span> Only the placeholder was listed.</td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">The best size of a picture offered in several</th><td class="c3"><span class="v v-n">No.</span> Only the size on screen.</td><td class="me"><span class="v v-y">Yes.</span> The largest.</td><td class="c4"><span class="v v-p">Partly.</span> Lists every size.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Video streams</th><td class="c3"><span class="v v-n">No</span> </td><td class="me"><span class="v v-y">Yes.</span> A Streams tab. Saves every piece and can join them with FFmpeg.</td><td class="c4"><span class="v v-n">No</span> </td></tr>
+<tr data-s3="1" data-s4="1"><th scope="row">OneClick!</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
+<tr class="grp"><th colspan="4" scope="colgroup">Names and lists</th></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Renaming masks</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes.</span> 29 tags, under the names 4 uses.</td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
+<tr data-s3="0" data-s4="1"><th scope="row">Names Windows cannot store are corrected</th><td class="c3"><span class="v v-n">No</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
+<tr data-s3="1" data-s4="1"><th scope="row">Text lists, in and out</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">aria2 input files</th><td class="c3"><span class="v v-n">No</span> </td><td class="me"><span class="v v-y">Yes.</span> Writes and reads them, mirrors and referrer included.</td><td class="c4"><span class="v v-p">Partly.</span> Writes them.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">The JSON lists of DownThemAll! 4</th><td class="c3"><span class="v v-n">No</span> </td><td class="me"><span class="v v-y">Yes.</span> Reads and writes them.</td><td class="c4"><span class="v v-p">Partly.</span> 4.16.1 drops the referrer when it reads one.</td></tr>
+<tr data-s3="1" data-s4="0"><th scope="row">Export to HTML</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-n">No</span> </td></tr>
+<tr class="grp"><th colspan="4" scope="colgroup">Look and feel</th></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Windows 11 look</th><td class="c3"><span class="v v-n">No</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4">A design of its own.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Dark mode</th><td class="c3"><span class="v v-n">No</span> </td><td class="me"><span class="v v-y">Yes.</span> Follows Windows.</td><td class="c4"><span class="v v-y">Yes.</span> Follows the system, or your choice.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">The Manager in a tab or a popup</th><td class="c3"><span class="v v-n">No.</span> A window.</td><td class="me"><span class="v v-n">No.</span> A window, on purpose.</td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Downloads also show in Firefox&#x27;s own list</th><td class="c3"><span class="v v-n">No</span> </td><td class="me"><span class="v v-n">No.</span> Left out on purpose.</td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Size</th><td class="c3">1.47 MB to install, 767 files.</td><td class="me">0.32 MB to install, 183 files.</td><td class="c4">Not compared.</td></tr>
+		</tbody>
+	</table>
+	<p class="cap">“Not compared” means we did not test it, not that it is missing. The official add-on is on <a href="https://addons.mozilla.org/en-US/firefox/addon/downthemall/">addons.mozilla.org</a>.</p>
+</section>
+<div class="wrap">
+	<section class="end">
+		<h2>Every change, one by one.</h2>
+		<p>The comparison above is the short version. Under the hood lists each repair and addition as before and now.</p>
+		<a class="btn btn-main" href="changes.html">Open Under the hood</a>
+	</section>
+</div>
+
+</main>
+<footer class="foot">
+	<div class="wrap foot-in">
+		<div>
+			<p>DownThemAll! Encore is an unofficial personal build of DownThemAll! 3. It is not affiliated with or endorsed by the DownThemAll! project or by Mozilla, and it is not distributed.</p>
+			<p>DownThemAll! was created by Federico Parodi, Stefano Verna and Nils Maier. Firefox is a trademark of the Mozilla Foundation. Windows is a trademark of Microsoft.</p>
+		</div>
+		<div>
+			<p><a href="index.html">Home</a> &nbsp; <a href="compare.html">Compare</a> &nbsp; <a href="changes.html">Under the hood</a></p>
+			<p><a href="https://addons.mozilla.org/en-US/firefox/addon/downthemall/">The official DownThemAll! on addons.mozilla.org</a></p>
+			<p>Set in Anybody and Instrument Sans, both under the SIL Open Font License.</p>
+		</div>
+	</div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
