@@ -185,7 +185,7 @@ $$("[data-count]").forEach(el => {
 			add: {old: ["b_addurl", 590, 389], now: ["addurl_m", 680, 697], alt: "Add Downloads"},
 			info: {old: ["b_info", 592, 403], now: ["info_m", 640, 536], alt: "Download Information"}
 		};
-		const NAMES = {old: "The original 3.1.2", now: "Encore", dark: "Encore in dark mode"};
+		const NAMES = {old: "DownThemAll! 3.1.2.146", now: "Encore", dark: "Encore in dark mode"};
 		const view = $(".ba-view", ba), stage = $(".ba-stage", ba), wins = $$("[data-win]", ba), looks = $$("[data-look]", ba), cap = $(".ba-cap", ba);
 		let win = "mgr", look = "now";
 		const show = () => {
@@ -207,7 +207,7 @@ $$("[data-count]").forEach(el => {
 			stage.append(img);
 			img.addEventListener("animationend", () => old.remove(), {once: true});
 			still && old.remove();
-			cap.textContent = look === "old" ? "The original on Firefox Nightly 147, at its own size: its windows were smaller." : "Encore, as it looks on Windows 11.";
+			cap.textContent = look === "old" ? "DownThemAll! 3.1.2.146 on Firefox Nightly 147, at its own size: its windows were smaller." : "Encore, as it looks on Windows 11.";
 		};
 		wins.forEach(b => b.addEventListener("click", () => { win = b.dataset.win; show(); }));
 		looks.forEach(b => b.addEventListener("click", () => { look = b.dataset.look; show(); }));
@@ -218,6 +218,20 @@ $$("[data-count]").forEach(el => {
 		}
 	}
 }
+
+/* Screenshots open large over the page, not in place of it */
+$$("a.zoom").forEach(a => a.addEventListener("click", e => {
+	e.preventDefault();
+	const box = document.createElement("dialog"), img = new Image();
+	box.className = "big";
+	img.src = a.href;
+	img.alt = $("img", a).alt;
+	box.append(img);
+	box.addEventListener("click", () => box.close());
+	box.addEventListener("close", () => box.remove());
+	document.body.append(box);
+	box.showModal();
+}));
 
 /* Renaming mask demo */
 {

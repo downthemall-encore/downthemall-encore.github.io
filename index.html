@@ -20,7 +20,7 @@
 <header class="top">
 	<div class="wrap top-in">
 		<a class="brand" href="index.html"><span class="glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><span class="brand-long">DownThemAll! </span>Encore</span></a>
-		<nav class="nav" aria-label="Pages"><a href="index.html" aria-current="page">Home</a><a href="compare.html">Compare</a><a href="changes.html">Under the hood</a></nav>
+		<nav class="nav" aria-label="Pages"><a href="index.html" aria-current="page">Home</a><a href="compare.html">Compare</a><a href="changes.html">Under the hood</a><a href="credits.html">Credits</a></nav>
 		<button class="theme" type="button" hidden aria-label="Switch between light and dark"><svg class="sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v2.6M10 15.9v2.6M1.5 10h2.6M15.9 10h2.6M4 4l1.8 1.8M14.2 14.2 16 16M4 16l1.8-1.8M14.2 5.8 16 4"/></svg><svg class="moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12.3A7 7 0 0 1 7.7 3.5a7 7 0 1 0 8.8 8.8z"/></svg></button>
 	</div>
 	<div class="read" aria-hidden="true"></div>
@@ -120,8 +120,8 @@
 		</div>
 	</div>
 	<div class="shots">
-		<figure><a href="assets/img/streams.webp"><img src="assets/img/streams.webp" width="1100" height="768" loading="lazy" alt="Screenshot of the Streams tab listing a video in three qualities, with 1,562 segments in the chosen one"></a><figcaption>The Streams tab. One video, three qualities, 1,564 files in the one that is ticked.</figcaption></figure>
-		<figure><a href="assets/img/mgrstreams.webp"><img src="assets/img/mgrstreams.webp" width="1200" height="720" loading="lazy" alt="Screenshot of the Download Manager with four streams, each as one row, one of them opened to show its files"></a><figcaption>In the Manager a stream is one row, with its files folded underneath.</figcaption></figure>
+		<figure><a class="zoom" href="assets/img/streams.webp" target="_blank" rel="noopener"><img src="assets/img/streams.webp" width="1100" height="768" loading="lazy" alt="Screenshot of the Streams tab listing a video in three qualities, with 1,562 segments in the chosen one"></a><figcaption>The Streams tab. One video, three qualities, 1,564 files in the one that is ticked.</figcaption></figure>
+		<figure><a class="zoom" href="assets/img/mgrstreams.webp" target="_blank" rel="noopener"><img src="assets/img/mgrstreams.webp" width="1200" height="720" loading="lazy" alt="Screenshot of the Download Manager with four streams, each as one row, one of them opened to show its files"></a><figcaption>In the Manager a stream is one row, with its files folded underneath.</figcaption></figure>
 	</div>
 </section>
 
@@ -153,7 +153,7 @@
 	<div class="ba">
 		<div class="ba-bar">
 			<div class="pick" role="group" aria-label="Window"><button data-win="mgr" aria-pressed="true">Download Manager</button><button data-win="sel">Selection</button><button data-win="prefs">Preferences</button><button data-win="add">Add Downloads</button><button data-win="info">Download Information</button></div>
-			<div class="pick" role="group" aria-label="Version"><button data-look="old">Original 3.1.2</button><button data-look="now" aria-pressed="true">Encore</button><button data-look="dark">Encore, dark</button></div>
+			<div class="pick" role="group" aria-label="Version"><button data-look="old">3.1.2, before</button><button data-look="now" aria-pressed="true">Encore</button><button data-look="dark">Encore, dark</button></div>
 		</div>
 		<div class="ba-view"><div class="ba-stage" style="aspect-ratio: 1100 / 540"><img src="assets/img/mgr_m.webp" width="1100" height="540" alt="Encore: the Download Manager"></div></div>
 		<p class="cap"><span class="ba-cap">Encore, as it looks on Windows 11.</span> Encore's pictures were captured on Linux and placed over a simulated Windows 11 backdrop, so real Windows differs slightly, mostly in the font.</p>
@@ -189,7 +189,7 @@
 
 <section class="sec wrap" id="from">
 	<div class="sec-head">
-		<h2>Smaller than the original, and it does more.</h2>
+		<h2>Smaller than it was, and it does more.</h2>
 		<p class="lede">Everything the build does not need was removed, what was broken was repaired, and what was missing was added.</p>
 	</div>
 	<div class="facts">
@@ -201,9 +201,9 @@
 	<div class="two">
 		<div class="who">
 			<h3>Still on 3.x?</h3>
-			<p class="lede">The original stops working after Firefox 147, so keeping it means keeping an old browser. Encore runs on current Firefox Developer Edition and Nightly.</p>
+			<p class="lede">3.x stops working after Firefox 147, so keeping it means keeping an old browser. Encore runs on current Firefox Developer Edition and Nightly.</p>
 			<ul class="plain">
-				<li><b>It takes the original's place</b> and picks up the queue, settings and filters you already have. A few renaming tags have new names.</li>
+				<li><b>It takes the place of 3.x</b> and picks up the queue, settings and filters you already have. A few renaming tags have new names.</li>
 				<li><b>93 repairs</b>, among them compressed downloads that failed at the very end, and server checksums that were never used.</li>
 				<li><b>New:</b> the Streams tab, aria2 and JSON lists, more renaming tags, pictures that load as you scroll.</li>
 			</ul>
@@ -230,8 +230,8 @@
 		<li><b>Unofficial.</b> A personal build. DownThemAll!'s authors did not make it and do not endorse it.</li>
 		<li><b>Not for download.</b> This site shows what the build does. It is not distributed.</li>
 		<li><b>Firefox Developer Edition or Nightly</b>, 149 or later. The build is unsigned and needs settings only those editions offer.</li>
-		<li><b>Windows only,</b> and styled for Windows 11. The original's Mac and Linux parts were removed.</li>
-		<li><b>English only.</b> The original's 20 other languages were removed.</li>
+		<li><b>Designed for Windows 11.</b> It runs on Windows, Mac and Linux, with the Windows 11 look on all three. Tested on Windows and Linux, not on Mac.</li>
+		<li><b>English only.</b> The 20 other languages were removed.</li>
 		<li><b>Tests and pictures</b> come from Linux builds of Firefox 161 and Nightly 164. Day to day it runs on Windows 11.</li>
 	</ul>
 </section>
@@ -239,9 +239,9 @@
 <div class="wrap">
 	<section class="end">
 		<h2>A showcase, not a download.</h2>
-		<p>Encore is not distributed. If you want to build it yourself, every change exists as a patch file against the original DownThemAll! 3.1.2.146. Ask, and it is yours.</p>
+		<p>Encore is not distributed. If you want to build it yourself, every change exists as a patch file against DownThemAll! 3.1.2.146. Ask, and it is yours.</p>
 		<a class="btn btn-main" href="https://github.com/downthemall-encore/downthemall-encore.github.io/issues">Ask for the patch files</a>
-		<p>DownThemAll! was created by Federico Parodi, Stefano Verna and Nils Maier, and the credit for it is theirs. Their current add-on, DownThemAll! 4, is on <a href="https://addons.mozilla.org/en-US/firefox/addon/downthemall/">addons.mozilla.org</a>.</p>
+		<p>DownThemAll! was created by Federico Parodi, Stefano Verna and Nils Maier. After them, xiaoxiaoflood, onemen and dimdamin kept the classic add-on running on newer Firefox, and Encore is built on their work: see <a href="credits.html">credits and lineage</a>. The official add-on today, DownThemAll! 4, is on <a href="https://addons.mozilla.org/en-US/firefox/addon/downthemall/">addons.mozilla.org</a>.</p>
 	</section>
 </div>
 
@@ -250,10 +250,11 @@
 	<div class="wrap foot-in">
 		<div>
 			<p>DownThemAll! Encore is an unofficial personal build of DownThemAll! 3. It is not affiliated with or endorsed by the DownThemAll! project or by Mozilla, and it is not distributed.</p>
-			<p>DownThemAll! was created by Federico Parodi, Stefano Verna and Nils Maier. Firefox is a trademark of the Mozilla Foundation. Windows is a trademark of Microsoft.</p>
+			<p>DownThemAll! was created by Federico Parodi, Stefano Verna and Nils Maier. The classic add-on was kept alive by xiaoxiaoflood, onemen and dimdamin: <a href="credits.html">credits and lineage</a>.</p>
+			<p>Firefox is a trademark of the Mozilla Foundation. Windows is a trademark of Microsoft.</p>
 		</div>
 		<div>
-			<p><a href="index.html">Home</a> &nbsp; <a href="compare.html">Compare</a> &nbsp; <a href="changes.html">Under the hood</a></p>
+			<p><a href="index.html">Home</a> &nbsp; <a href="compare.html">Compare</a> &nbsp; <a href="changes.html">Under the hood</a> &nbsp; <a href="credits.html">Credits</a></p>
 			<p><a href="https://addons.mozilla.org/en-US/firefox/addon/downthemall/">The official DownThemAll! on addons.mozilla.org</a></p>
 			<p>Set in Anybody and Instrument Sans, both under the SIL Open Font License.</p>
 		</div>

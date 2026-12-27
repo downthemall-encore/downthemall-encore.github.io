@@ -237,6 +237,20 @@ body[data-from="3"] .from-3, body[data-from="4"] .from-4, body[data-from="all"] 
 body[data-from="3"] .c4, body[data-from="4"] .c3 { display: none; }
 body[data-diff="1"][data-from="3"] tr[data-s3="1"], body[data-diff="1"][data-from="4"] tr[data-s4="1"], body[data-diff="1"][data-from="all"] tr[data-s3="1"][data-s4="1"] { display: none; }
 
+/* Credits: the lineage as a bar stood on end, one segment per hand it passed through */
+.line-h { margin-top: 3.5rem; font-size: clamp(1.5rem, 3vw, 2.1rem); }
+.line { list-style: none; margin: 1.4rem 0 0; padding: 0; max-width: 50rem; }
+.line li { position: relative; padding: .2rem 0 1.9rem 2rem; }
+.line li::before { content: ""; position: absolute; left: 0; top: .35rem; bottom: .35rem; width: 7px; border-radius: 4px; background: var(--done); }
+.line li.line-now::before { background: var(--run); }
+.line h3 { font-size: 1.35rem; } .line p { margin-top: .45rem; color: var(--dim); }
+
+/* A picture opened large, over the page */
+.zoom { display: block; cursor: zoom-in; }
+.big { border: 0; padding: 0; background: none; max-width: none; max-height: none; width: 100vw; height: 100vh; cursor: zoom-out; }
+.big::backdrop { background: rgb(4 8 20 / .86); backdrop-filter: blur(6px); }
+.big img { width: 100%; height: 100%; object-fit: contain; padding: clamp(.5rem, 3vw, 2.5rem); }
+
 /* Under the hood */
 .find { margin-top: 2rem; position: sticky; top: 4rem; z-index: 5; padding: .6rem .8rem; margin-inline: -.8rem; border: 1px solid var(--line); border-radius: 14px; background: light-dark(rgb(237 241 249 / .82), rgb(7 12 29 / .82)); backdrop-filter: blur(16px); display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; align-items: center; }
 .find input { flex: 1 1 16rem; max-width: 30rem; font: 500 1rem/1.2 var(--text); padding: .75rem 1rem; border-radius: 10px; border: 1px solid var(--line); background: var(--pane-solid); color: var(--ink); }
@@ -267,7 +281,7 @@ body[data-diff="1"][data-from="3"] tr[data-s3="1"], body[data-diff="1"][data-fro
 	.cmp thead th { position: static; }
 }
 @media (max-width: 640px) {
-	.brand-long { display: none; } .nav a { padding: .38rem .6rem; font-size: .9rem; } .nav a:first-child { display: none; }
+	.brand-long { display: none; } .nav a { padding: .38rem .6rem; font-size: .9rem; } .nav a:first-child, .nav a:last-child { display: none; }
 	.mgr-row { grid-template-columns: minmax(0, 1.5fr) minmax(5.6rem, 1fr) 4.6rem; gap: .6rem; padding-inline: .7rem; font-size: .88rem; } .mgr-list { margin: 0 .4rem; } .mgr-pct { display: none; }
 	.ba-view { overflow-x: auto; } .ba-stage { min-width: 600px; }
 	body:not([data-from="4"]) .c4, body[data-from="4"] .c3 { display: none; }
