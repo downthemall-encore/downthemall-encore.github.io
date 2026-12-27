@@ -8,6 +8,23 @@ const seen = (el, fn, opts = {threshold: .35}) => {
 	io.observe(el);
 };
 
+/* Light or dark: follows the system until you choose, and remembers the choice on this device */
+{
+	const btn = $(".theme"), root = document.documentElement, sys = matchMedia("(prefers-color-scheme: dark)");
+	const now = () => root.dataset.theme || (sys.matches ? "dark" : "light");
+	const show = () => { btn.dataset.now = now(); btn.setAttribute("aria-label", `Switch to ${now() === "dark" ? "light" : "dark"} mode`); };
+	btn.hidden = false;
+	btn.addEventListener("click", () => {
+		const to = now() === "dark" ? "light" : "dark", same = to === (sys.matches ? "dark" : "light");
+		// choosing what the system already shows goes back to following the system
+		if (same) { delete root.dataset.theme; } else { root.dataset.theme = to; }
+		try { same ? localStorage.removeItem("theme") : localStorage.setItem("theme", to); } catch (ex) { /* private mode: the choice lasts for this page */ }
+		show();
+	});
+	sys.addEventListener("change", show);
+	show();
+}
+
 /* Reading progress, as a segmented bar */
 {
 	const bar = $(".read");
