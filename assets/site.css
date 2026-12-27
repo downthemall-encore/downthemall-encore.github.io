@@ -243,6 +243,8 @@ body[data-diff="1"][data-from="3"] tr[data-s3="1"], body[data-diff="1"][data-fro
 .line li { position: relative; padding: .2rem 0 1.9rem 2rem; }
 .line li::before { content: ""; position: absolute; left: 0; top: .35rem; bottom: .35rem; width: 7px; border-radius: 4px; background: var(--done); }
 .line li.line-now::before { background: var(--run); }
+.line figure { margin: 1.3rem 0 .3rem; max-width: 600px; } .line figure img { border-radius: 4px; box-shadow: 0 24px 60px -26px rgb(0 0 0 / .6); }
+.line figcaption { margin-top: .7rem; font-size: .92rem; color: var(--dim); } .line figcaption b { color: var(--ink); font-weight: 600; }
 .line h3 { font-size: 1.35rem; } .line p { margin-top: .45rem; color: var(--dim); }
 
 /* A picture opened large, over the page */
