@@ -31,15 +31,15 @@
 	<p class="lede">What each version does, in plain words. What is said about 4.x comes from its published source, version 4.16.1, and its page on addons.mozilla.org. What is said about 3.x comes from running 3.1.2.146, the last community build of it.</p>
 	<div class="from from-3">
 		<h2>If you use 3.x</h2>
-		<p>You already know how it works: the same windows, the same masks and filters. What is new is that it runs on a current Firefox again, that 100 things which were broken are repaired, and that it looks like it belongs on Windows 11. To use a build like this you move to Firefox Developer Edition or Nightly.</p>
+		<p>You already know how it works: the same windows, the same masks and filters. What is new is that it runs on a current Firefox again, that 100 things which were broken are repaired, and that it looks like it belongs on Windows 11. It runs in every edition of Firefox with a loader, and in Developer Edition and Nightly without one: see <a href="index.html#builds">the two builds</a>.</p>
 	</div>
 	<div class="from from-4">
 		<h2>If you use 4.x</h2>
-		<p>4 is the official add-on, it is signed, and it runs in every Firefox, which Encore does not. In exchange 4 leaves the transfer to Firefox's own downloader. Encore does the transfer itself, the way a separate download program would, and that is where the differences below come from. Four things 4 has were left out of Encore on purpose: the Manager in a tab or popup, a manual light or dark choice, downloads shown in Firefox's own list, and other languages.</p>
+		<p>4 is the official add-on, it is signed, and it installs in every Firefox with one click, which Encore does not. In exchange 4 leaves the transfer to Firefox's own downloader. Encore does the transfer itself, the way a separate download program would, and that is where the differences below come from. Four things 4 has were left out of Encore on purpose: the Manager in a tab or popup, a manual light or dark choice, downloads shown in Firefox's own list, and other languages.</p>
 	</div>
 	<div class="from from-all">
 		<h2>Three versions of one idea</h2>
-		<p>3.x is the classic add-on, which volunteers kept running until Firefox 147. 4.x is its official successor, rewritten to the rules for modern extensions. Encore is the classic add-on, repaired and rebuilt, for Firefox Developer Edition and Nightly.</p>
+		<p>3.x is the classic add-on, which volunteers kept running until Firefox 147. 4.x is its official successor, rewritten to the rules for modern extensions. Encore is the classic add-on, repaired and rebuilt for current Firefox.</p>
 	</div>
 	<div class="cmp-tools">
 		<div class="pick" role="group" aria-label="Which version do you use?"><button data-pick="3">I use 3.x</button><button data-pick="4">I use 4.x</button><button data-pick="all">Show all three</button></div>
@@ -49,7 +49,7 @@
 		<thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col" class="c3">DownThemAll! 3.x<small>3.1.2.146, its last community build</small></th><th scope="col" class="me">Encore<small>This build</small></th><th scope="col" class="c4">DownThemAll! 4.x<small>The official add-on, 4.16.1</small></th></tr></thead>
 		<tbody>
 <tr class="grp"><th colspan="4" scope="colgroup">Where it runs</th></tr>
-<tr data-s3="0" data-s4="0"><th scope="row">Current Firefox</th><td class="c3"><span class="v v-n">No.</span> It stops working after Firefox 147.</td><td class="me"><span class="v v-p">Partly.</span> Developer Edition and Nightly, 149 or later.</td><td class="c4"><span class="v v-y">Yes.</span> Every edition, the ordinary release included.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Current Firefox</th><td class="c3"><span class="v v-n">No.</span> It stops working after Firefox 147.</td><td class="me"><span class="v v-y">Yes.</span> Every edition, 149 or later, with a loader. Developer Edition and Nightly also without one.</td><td class="c4"><span class="v v-y">Yes.</span> Every edition, with nothing to set up.</td></tr>
 <tr data-s3="0" data-s4="0"><th scope="row">Ready to install</th><td class="c3"><span class="v v-n">No.</span> Not for a current Firefox.</td><td class="me"><span class="v v-n">No.</span> A showcase. Unsigned, and not distributed.</td><td class="c4"><span class="v v-y">Yes.</span> From addons.mozilla.org.</td></tr>
 <tr data-s3="0" data-s4="0"><th scope="row">Works on</th><td class="c3">Windows, Mac and Linux.</td><td class="me">Windows, Mac and Linux. The interface is designed for Windows 11.</td><td class="c4">Windows, Mac and Linux.</td></tr>
 <tr data-s3="0" data-s4="0"><th scope="row">Languages</th><td class="c3">21.</td><td class="me">English only.</td><td class="c4">Many.</td></tr>
@@ -64,7 +64,7 @@
 <tr data-s3="0" data-s4="0"><th scope="row">Schedule</th><td class="c3"><span class="v v-p">Partly.</span> The Manager never opened by itself at the start time.</td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-n">No</span> </td></tr>
 <tr data-s3="1" data-s4="1"><th scope="row">Limit of connections per site</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
 <tr data-s3="0" data-s4="0"><th scope="row">Compressed downloads</th><td class="c3"><span class="v v-n">No.</span> They failed at the very end.</td><td class="me"><span class="v v-y">Yes.</span> gzip, deflate, Brotli and Zstandard.</td><td class="c4"><span class="v v-y">Yes.</span> Firefox handles them.</td></tr>
-<tr data-s3="0" data-s4="0"><th scope="row">Sites behind Cloudflare</th><td class="c3"><span class="v v-n">No.</span> Refused, because one cookie was left out.</td><td class="me"><span class="v v-y">Yes.</span> Sent with every cookie Firefox would send.</td><td class="c4">Not compared.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Sites behind Cloudflare</th><td class="c3"><span class="v v-n">No.</span> Refused, because one cookie was left out.</td><td class="me"><span class="v v-y">Yes.</span> Sent with every cookie Firefox would send.</td><td class="c4"><span class="v v-y">Yes.</span> Firefox&#x27;s own downloader sends that cookie.</td></tr>
 <tr class="grp"><th colspan="4" scope="colgroup">Finding files on a page</th></tr>
 <tr data-s3="1" data-s4="1"><th scope="row">Every link, picture and video in one window, with filters</th><td class="c3"><span class="v v-y">Yes</span> </td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
 <tr data-s3="0" data-s4="1"><th scope="row">Pictures that load as you scroll</th><td class="c3"><span class="v v-n">No.</span> Only the placeholder was listed.</td><td class="me"><span class="v v-y">Yes</span> </td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
@@ -83,10 +83,10 @@
 <tr data-s3="0" data-s4="0"><th scope="row">Dark mode</th><td class="c3"><span class="v v-n">No</span> </td><td class="me"><span class="v v-y">Yes.</span> Follows Windows.</td><td class="c4"><span class="v v-y">Yes.</span> Follows the system, or your choice.</td></tr>
 <tr data-s3="0" data-s4="0"><th scope="row">The Manager in a tab or a popup</th><td class="c3"><span class="v v-n">No.</span> A window.</td><td class="me"><span class="v v-n">No.</span> A window, on purpose.</td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
 <tr data-s3="0" data-s4="0"><th scope="row">Downloads also show in Firefox&#x27;s own list</th><td class="c3"><span class="v v-n">No</span> </td><td class="me"><span class="v v-n">No.</span> Left out on purpose.</td><td class="c4"><span class="v v-y">Yes</span> </td></tr>
-<tr data-s3="0" data-s4="0"><th scope="row">Size</th><td class="c3">1.47 MB to install, 767 files.</td><td class="me">0.32 MB to install, 183 files.</td><td class="c4">Not compared.</td></tr>
+<tr data-s3="0" data-s4="0"><th scope="row">Size</th><td class="c3">1.47 MB to install, 767 files.</td><td class="me">0.32 MB to install, 183 files.</td><td class="c4">0.98 MB to install, 96 files.</td></tr>
 		</tbody>
 	</table>
-	<p class="cap">“Not compared” means we did not test it, not that it is missing. The official add-on is on <a href="https://addons.mozilla.org/en-US/firefox/addon/downthemall/">addons.mozilla.org</a>.</p>
+	<p class="cap">4.x was tried as version 4.16.1 in Firefox 161. The official add-on is on <a href="https://addons.mozilla.org/en-US/firefox/addon/downthemall/">addons.mozilla.org</a>.</p>
 </section>
 <div class="wrap">
 	<section class="end">

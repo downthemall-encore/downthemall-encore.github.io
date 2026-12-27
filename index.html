@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DownThemAll! Encore: the most versatile download manager inside Firefox</title>
-<meta name="description" content="An unofficial revival of DownThemAll! 3 for Firefox Developer Edition and Nightly: several connections per file, checksums, mirrors, Metalink, video streams and renaming masks, redrawn in Windows 11 style. A showcase, not a download.">
+<meta name="description" content="An unofficial revival of DownThemAll! 3 for current Firefox: several connections per file, checksums, mirrors, Metalink, video streams and renaming masks, redrawn in Windows 11 style. A showcase, not a download.">
 <meta property="og:title" content="DownThemAll! Encore: the most versatile download manager inside Firefox">
-<meta property="og:description" content="An unofficial revival of DownThemAll! 3 for Firefox Developer Edition and Nightly: several connections per file, checksums, mirrors, Metalink, video streams and renaming masks, redrawn in Windows 11 style. A showcase, not a download.">
+<meta property="og:description" content="An unofficial revival of DownThemAll! 3 for current Firefox: several connections per file, checksums, mirrors, Metalink, video streams and renaming masks, redrawn in Windows 11 style. A showcase, not a download.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://downthemall-encore.github.io/">
 <meta name="color-scheme" content="light dark">
@@ -40,7 +40,7 @@
 	<div class="hero-grid">
 		<p class="hero-say">The most versatile download manager that runs inside Firefox.</p>
 		<div>
-			<p class="hero-more">Several connections per file, checksums, mirrors, Metalink, video streams, renaming masks, a schedule and a speed limit: one add-on does all of it. Encore is the classic DownThemAll! 3, repaired for Firefox Developer Edition and Nightly and redrawn in Windows 11 style.</p>
+			<p class="hero-more">Several connections per file, checksums, mirrors, Metalink, video streams, renaming masks, a schedule and a speed limit: one add-on does all of it. Encore is the classic DownThemAll! 3, repaired for current Firefox and redrawn in Windows 11 style.</p>
 			<div class="btns">
 				<a class="btn btn-main" href="#handles">See what it handles</a>
 				<a class="btn" href="compare.html">Compare with 3.x and 4.x</a>
@@ -201,8 +201,10 @@
 	<div class="two">
 		<div class="who">
 			<h3>Still on 3.x?</h3>
-			<p class="lede">3.x stops working after Firefox 147, so keeping it means keeping an old browser. Encore runs on current Firefox Developer Edition and Nightly.</p>
+			<p class="lede">3.x stops working after Firefox 147, so keeping it means keeping an old browser. Encore lets you move to the latest Firefox, whichever edition you use.</p>
 			<ul class="plain">
+				<li><b>To the latest Stable or Beta:</b> <a href="https://github.com/onemen/firefox-scripts">onemen's loader</a> with the <a href="#builds">loader-required build</a>.</li>
+				<li><b>To the latest Developer Edition or Nightly:</b> the same, or the <a href="#builds">loader-free build</a> with two settings in <code>about:config</code>.</li>
 				<li><b>It takes the place of 3.x</b> and picks up the queue, settings and filters you already have. A few renaming tags have new names.</li>
 				<li><b>100 repairs</b>, among them compressed downloads that failed at the very end, and server checksums that were never used.</li>
 				<li><b>New:</b> the Streams tab, aria2 and JSON lists, more renaming tags, pictures that load as you scroll.</li>
@@ -222,6 +224,33 @@
 	</div>
 </section>
 
+<section class="sec wrap" id="builds">
+	<div class="sec-head">
+		<h2>One add-on, two builds.</h2>
+		<p class="lede">Both are the same Encore: the same windows, the same features, the same build number. They differ only in how Firefox lets them in.</p>
+	</div>
+	<div class="two">
+		<div class="who">
+			<h3>Loader-required build</h3>
+			<p class="lede">A classic add-on, the kind 3.x always was. Firefox no longer runs these by itself, so a loader goes into Firefox first.</p>
+			<ul class="plain">
+				<li><b>Runs in every edition:</b> Stable, Beta, Developer Edition and Nightly.</li>
+				<li><b>Needs:</b> <a href="https://github.com/onemen/firefox-scripts">onemen's loader</a>, set up once.</li>
+				<li><b>For you if</b> you stay on Stable or Beta, or already use the loader for other classic add-ons.</li>
+			</ul>
+		</div>
+		<div class="who">
+			<h3>Loader-free build</h3>
+			<p class="lede">The same add-on, packaged as a modern extension. Nothing is added to Firefox itself.</p>
+			<ul class="plain">
+				<li><b>Runs in:</b> Developer Edition and Nightly only. Stable and Beta refuse it.</li>
+				<li><b>Needs:</b> two settings in <code>about:config</code>: <code>xpinstall.signatures.required</code> off and <code>extensions.experiments.enabled</code> on.</li>
+				<li><b>For you if</b> you are on Developer Edition or Nightly and would rather not install a loader.</li>
+			</ul>
+		</div>
+	</div>
+</section>
+
 <section class="sec wrap" id="small-print">
 	<div class="sec-head">
 		<h2>The small print, in full size.</h2>
@@ -229,7 +258,7 @@
 	<ul class="small">
 		<li><b>Unofficial.</b> A personal build. DownThemAll!'s authors did not make it and do not endorse it.</li>
 		<li><b>Not for download.</b> This site shows what the build does. It is not distributed.</li>
-		<li><b>Firefox Developer Edition or Nightly</b>, 149 or later. The build is unsigned and needs settings only those editions offer.</li>
+		<li><b>Firefox 149 or later.</b> Both builds are unsigned. One needs a loader and runs in every edition; the other needs none and runs in Developer Edition and Nightly only. See <a href="#builds">the two builds</a>.</li>
 		<li><b>Designed for Windows 11.</b> It runs on Windows, Mac and Linux, with the Windows 11 look on all three.</li>
 		<li><b>English only.</b> The 20 other languages were removed.</li>
 		<li><b>Tests and pictures</b> come from Linux builds of Firefox 161 and Nightly 164. Day to day it runs on Windows 11.</li>

@@ -1,7 +1,7 @@
 # DownThemAll! Encore
 
 The site at <https://downthemall-encore.github.io>: a showcase of an unofficial personal build of
-DownThemAll! 3 for Firefox Developer Edition and Nightly.
+DownThemAll! 3 for current Firefox.
 
 The build itself is not distributed here. Patch files against DownThemAll! 3.1.2.146
 are available on request: open an issue.
