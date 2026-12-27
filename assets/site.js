@@ -186,25 +186,28 @@ $$("[data-count]").forEach(el => {
 			info: {old: ["b_info", 592, 403], now: ["info_m", 640, 536], alt: "Download Information"}
 		};
 		const NAMES = {old: "The original 3.1.2", now: "Encore", dark: "Encore in dark mode"};
-		const view = $(".ba-view", ba), wins = $$("[data-win]", ba), looks = $$("[data-look]", ba), cap = $(".ba-cap", ba);
+		const view = $(".ba-view", ba), stage = $(".ba-stage", ba), wins = $$("[data-win]", ba), looks = $$("[data-look]", ba), cap = $(".ba-cap", ba);
 		let win = "mgr", look = "now";
 		const show = () => {
 			const s = SHOTS[win];
 			if (!s[look]) { look = "now"; }
-			const [file, w, h] = s[look];
+			const [file, w, h] = s[look], [, W, H] = s.now;
 			wins.forEach(b => b.setAttribute("aria-pressed", b.dataset.win === win));
 			looks.forEach(b => { b.setAttribute("aria-pressed", b.dataset.look === look); b.hidden = !s[b.dataset.look]; });
-			const old = $("img:not(.under)", view), img = new Image(w, h);
-			$$(".under", view).forEach(u => u.remove());
-			old.classList.remove("in"); old.classList.add("under");
+			const old = $("img:not(.out)", stage), img = new Image(w, h);
+			$$(".out", stage).forEach(u => u.remove());
+			old.classList.remove("in"); old.classList.add("out");
 			img.src = `assets/img/${file}.webp`;
 			img.alt = `${NAMES[look]}: ${s.alt}`;
 			img.className = "in";
-			view.style.maxWidth = w + "px";
-			view.append(img);
+			// the frame is Encore's window; the original keeps its own size inside it
+			view.style.maxWidth = W + "px";
+			stage.style.aspectRatio = `${W} / ${H}`;
+			img.style.width = w / W * 100 + "%";
+			stage.append(img);
 			img.addEventListener("animationend", () => old.remove(), {once: true});
 			still && old.remove();
-			cap.textContent = look === "old" ? "The original on Firefox Nightly 147." : "Encore, as it looks on Windows 11.";
+			cap.textContent = look === "old" ? "The original on Firefox Nightly 147, at its own size: its windows were smaller." : "Encore, as it looks on Windows 11.";
 		};
 		wins.forEach(b => b.addEventListener("click", () => { win = b.dataset.win; show(); }));
 		looks.forEach(b => b.addEventListener("click", () => { look = b.dataset.look; show(); }));

@@ -164,10 +164,13 @@ p { margin: 0; }
 .pick button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: transparent; }
 .ba-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
 .ba-view { position: relative; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--pane-solid); box-shadow: 0 40px 90px -45px light-dark(rgb(11 99 206 / .5), rgb(0 0 0 / .85)); }
-.ba-view img { width: 100%; }
-.ba-view img.in { animation: wipe .7s cubic-bezier(.6, 0, .2, 1) both; }
-.ba-view img.under { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 0 0; }
+/* The frame keeps the size of Encore's window. The original is shown inside it at its own, smaller size, so nothing jumps. */
+.ba-stage { position: relative; background: linear-gradient(135deg, light-dark(#b7cbee, #16224d), light-dark(#d9caf1, #2a2152)); }
+.ba-stage img { position: absolute; inset: 0; margin: auto; height: auto; box-shadow: 0 18px 50px -18px rgb(0 0 0 / .55); }
+.ba-stage img.in { animation: wipe .7s cubic-bezier(.6, 0, .2, 1) both; }
+.ba-stage img.out { animation: fade .5s both; }
 @keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes fade { to { opacity: 0; } }
 
 /* Renaming mask demo */
 .mask { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); margin-top: 2.4rem; align-items: start; }
@@ -248,7 +251,7 @@ body[data-diff="1"][data-from="3"] tr[data-s3="1"], body[data-diff="1"][data-fro
 .rows .lead { color: var(--ink); font-weight: 500; }
 .k-ui { color: var(--run); font-weight: 600; } .k-net { color: var(--alt); font-weight: 600; } .k-bad { color: var(--fail); font-weight: 600; }
 .key { margin-top: 1.2rem; max-width: 52rem; font-size: .95rem; color: var(--dim); }
-.rows .now::before { content: ""; position: absolute; left: 0; top: .5em; width: 5px; height: 1.6em; border-radius: 3px; background: var(--done); }
+.rows .now::before { content: ""; position: absolute; left: 0; top: .3em; bottom: .3em; width: 5px; border-radius: 3px; background: var(--done); }
 .rows-cut .now::before { background: var(--dim); }
 [hidden] { display: none !important; }
 
@@ -266,7 +269,7 @@ body[data-diff="1"][data-from="3"] tr[data-s3="1"], body[data-diff="1"][data-fro
 @media (max-width: 640px) {
 	.brand-long { display: none; } .nav a { padding: .38rem .6rem; font-size: .9rem; } .nav a:first-child { display: none; }
 	.mgr-row { grid-template-columns: minmax(0, 1.5fr) minmax(5.6rem, 1fr) 4.6rem; gap: .6rem; padding-inline: .7rem; font-size: .88rem; } .mgr-list { margin: 0 .4rem; } .mgr-pct { display: none; }
-	.ba-view { overflow-x: auto; } .ba-view img { min-width: 600px; } .ba-view img.under { display: none; }
+	.ba-view { overflow-x: auto; } .ba-stage { min-width: 600px; }
 	body:not([data-from="4"]) .c4, body[data-from="4"] .c3 { display: none; }
 	.cmp th[scope="row"] { width: 30%; } .cmp td { width: 35%; } .cmp { font-size: .92rem; }
 	.cmp td.me { padding-left: .6rem; } .cmp thead th.me { padding-left: .6rem; } .cmp td.c4, .cmp thead th.c4 { padding-left: .8rem; }
@@ -277,7 +280,7 @@ body[data-diff="1"][data-from="3"] tr[data-s3="1"], body[data-diff="1"][data-fro
 	html { scroll-behavior: auto; }
 	.mica i { animation: none; }
 	.case .mb i::after { animation: none !important; transform: scaleX(1); }
-	.ba-view img.in { animation: none; }
+	.ba-stage img { animation: none !important; }
 	.btn { transition: none; }
 }
 @media (max-width: 400px) {
