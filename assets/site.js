@@ -182,8 +182,8 @@ $$("[data-count]").forEach(el => {
 			mgr: {old: ["b_mgr", 1092, 506], now: ["mgr_m", 1100, 540], dark: ["mgrd_m", 1100, 540], alt: "the Download Manager"},
 			sel: {old: ["b_sel", 992, 726], now: ["sel_m", 1000, 760], dark: ["seld_m", 1000, 760], alt: "the selection window"},
 			prefs: {old: ["b_prefs", 892, 726], now: ["prefs_m", 900, 934], dark: ["prefsd_m", 900, 934], alt: "Preferences"},
-			add: {old: ["b_addurl", 590, 389], now: ["addurl_m", 680, 697], dark: ["addurld_m", 680, 697], alt: "Add Downloads"},
-			info: {old: ["b_info", 592, 403], now: ["info_m", 640, 564], dark: ["infod_m", 640, 564], alt: "Download Information"}
+			add: {old: ["b_addurl", 590, 381], now: ["addurl_m", 680, 697], dark: ["addurld_m", 680, 697], alt: "Add Downloads"},
+			info: {old: ["b_info", 592, 395], now: ["info_m", 640, 564], dark: ["infod_m", 640, 564], alt: "Download Information"}
 		};
 		const NAMES = {old: "DownThemAll! 3.1.2.146", now: "Encore", dark: "Encore in dark mode"};
 		const view = $(".ba-view", ba), stage = $(".ba-stage", ba), wins = $$("[data-win]", ba), looks = $$("[data-look]", ba), cap = $(".ba-cap", ba);

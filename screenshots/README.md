@@ -1,6 +1,6 @@
 # Screenshots
 
-Full-quality pictures of DownThemAll! Encore, build 20261227, and of the original 3.1.2.146 for comparison.
+Full-quality pictures of DownThemAll! Encore, build 20261227, and of the original 3.1.2.146 (10 May 2026) for comparison.
 All are lossless PNG at 2 device pixels per CSS pixel: a window that is 1100 × 540 on screen is 2200 × 1080 here.
 
 | Folder | What it holds |
